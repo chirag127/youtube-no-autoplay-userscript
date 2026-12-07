@@ -26,6 +26,22 @@ Click the Tampermonkey/Violentmonkey icon → open the menu for this userscript:
 
 Each toggle persists via `GM_setValue`. **Reload the tab** to apply.
 
+## Run and test
+
+There is no build step and no test suite. Syntax check:
+
+```sh
+node --check youtube-no-autoplay.user.js
+```
+
+No output and exit code 0 means the syntax is valid. Manual test: install it, open a YouTube video, and confirm the autoplay toggle is off.
+
+## Project layout
+
+- `youtube-no-autoplay.user.js` - the whole userscript.
+- `okf/` - knowledge bundle (architecture, commands, decisions).
+- `LICENSE` - MIT.
+
 ## Known limitations
 
 - End-card CSS matches YouTube's current class names — if YouTube rewrites the player, the selectors need updating.
