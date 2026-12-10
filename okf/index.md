@@ -9,5 +9,3 @@ description: Knowledge bundle for the YouTube no-autoplay and no-end-cards users
 - [Architecture](architecture.md) - how the single script works.
 - [Commands](commands.md) - checks you can run.
 - [Decisions](decisions.md) - design choices seen in the code.
-
-Shared workspace guidance lives in C:/ws/okf/index.md.
